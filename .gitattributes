@@ -1,0 +1,3 @@
+*.cairo linguist-detectable=true linguist-language=Cairo
+README.md linguist-detectable=false
+LICENSE linguist-detectable=false
