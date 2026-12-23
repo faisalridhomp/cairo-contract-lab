@@ -1,0 +1,16 @@
+[package]
+name = "cairo_contract_lab"
+version = "0.1.0"
+edition = "2024_07"
+license = "MIT"
+description = "Cairo/Starknet vault accounting lab: owner access control, pause, events, u256 balances"
+
+[dependencies]
+starknet = "2.22.0"
+
+[dev-dependencies]
+cairo_test = "2.22.0"
+
+[[target.starknet-contract]]
+sierra = true
+casm = true
